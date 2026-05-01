@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+prophet
+statsmodels
+scikit-learn
+langchain
+jupyter
