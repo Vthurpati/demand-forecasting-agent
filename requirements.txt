@@ -6,4 +6,9 @@ prophet
 statsmodels
 scikit-learn
 langchain
+langchain-anthropic
+langchain-core
+langgraph
+anthropic
 jupyter
+streamlit

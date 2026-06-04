@@ -1,0 +1,84 @@
+SAMPLE QUERIES — U.S. Electricity Demand Forecasting Agent
+==========================================================
+Data covers: 2019-01-01 (historical actuals) through 2025-12-31 (Prophet forecast)
+Model: Facebook Prophet | LLM: Claude Sonnet via Anthropic API
+==========================================================
+
+──────────────────────────────────────────────────────────
+QUERY 1
+──────────────────────────────────────────────────────────
+You: What will electricity demand be in August 2025?
+
+Agent: Based on the Prophet model forecast for August 2025, average daily
+electricity demand across the U.S. Lower 48 is projected to be around
+540,747 MWh per day. The peak day is expected on August 6, reaching
+555,254 MWh, while the lowest day of the month should be around
+502,002 MWh. These are model predictions — the 80% confidence interval
+spans roughly ±40,000 MWh/day around the central forecast.
+
+──────────────────────────────────────────────────────────
+QUERY 2
+──────────────────────────────────────────────────────────
+You: When is peak demand expected this summer?
+
+Agent: The peak demand for summer 2025 (June through August) is forecast
+to occur on July 23, 2025, reaching approximately 564,294 MWh — about
+564 GWh in a single day. The average daily demand across the full
+summer season is projected at 529,625 MWh. Summer peaks are driven
+primarily by air conditioning load, and this forecast is consistent
+with the historical pattern where late July typically sees the highest
+grid stress.
+
+──────────────────────────────────────────────────────────
+QUERY 3
+──────────────────────────────────────────────────────────
+You: How much has electricity demand grown since 2019?
+
+Agent: Annual average daily demand grew from 458,274 MWh in 2019 to
+476,171 MWh in 2024 — an increase of roughly 3.9% over five years,
+or about 0.8% per year. This relatively modest growth reflects
+efficiency gains and the lingering demand suppression from COVID-19
+in 2020 (which pulled the 5-year average down). Looking at 2024
+alone, demand was at its highest point in the dataset, suggesting
+acceleration driven by data centre buildout and EV adoption.
+
+──────────────────────────────────────────────────────────
+QUERY 4
+──────────────────────────────────────────────────────────
+You: What was the lowest demand period in 2020?
+
+Agent: The single lowest demand day in 2020 was April 5, 2020, when
+average daily demand dropped to just 352,215 MWh — a record low
+for the dataset. This coincides with the first weeks of widespread
+COVID-19 lockdowns, when commercial, industrial, and office load
+collapsed simultaneously. For context, that is about 23% below the
+2020 annual average of 443,285 MWh, and nearly 100 GWh per day
+below a typical winter peak.
+
+──────────────────────────────────────────────────────────
+QUERY 5
+──────────────────────────────────────────────────────────
+You: Compare summer 2024 vs summer 2023 demand.
+
+Agent: Summer 2024 (June–August) averaged 546,458 MWh per day,
+compared to 530,803 MWh per day in summer 2023 — an increase of
+2.9% year-over-year. Both summers were driven by heat waves pushing
+air conditioning load, but 2024 saw a notably stronger sustained
+level, likely reflecting increased electrification and data centre
+demand. The 2024 summer peak reached 689,134 MWh on a single day,
+versus 689,051 MWh in 2023, meaning the peaks were nearly identical
+but the overall seasonal floor was higher in 2024.
+
+==========================================================
+HOW TO RUN THE AGENT
+==========================================================
+1. Set your Anthropic API key:
+     Windows : set ANTHROPIC_API_KEY=your_key_here
+     Mac/Linux: export ANTHROPIC_API_KEY=your_key_here
+
+2. Launch:
+     python agent/forecasting_agent.py
+
+3. Type any question at the "You:" prompt.
+   Type 'help' for more examples, 'quit' to exit.
+==========================================================

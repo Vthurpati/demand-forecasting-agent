@@ -59,6 +59,8 @@ Thumbs.db
 *.env
 secrets.yaml
 credentials.json
+.streamlit/secrets.toml
+
 
 # Distribution
 *.whl
